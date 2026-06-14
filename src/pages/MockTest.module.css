@@ -1,0 +1,199 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.header h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+.header p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.timerBanner {
+  background: var(--error-glow);
+  color: var(--error);
+  border: 1px solid var(--error);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: center;
+  font-size: 1.1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.clockIcon {
+  width: 22px;
+  height: 22px;
+}
+
+.mainPanel {
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.mockOverview {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.mockIcon {
+  width: 56px;
+  height: 56px;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.info h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.info ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  padding: 0.25rem 0;
+}
+
+.info ul li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.info ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--success);
+  font-weight: 700;
+}
+
+.startBtn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+  color: white;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-lg);
+  align-self: flex-start;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+  transition: transform var(--transition-fast);
+}
+
+.startBtn:hover {
+  transform: translateY(-1px);
+}
+
+.scoreCardArea {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.scoreHeader {
+  width: 100%;
+}
+
+.passBadge, .failBadge {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid transparent;
+}
+
+.passBadge {
+  background: var(--success-glow);
+  color: var(--success);
+  border-color: var(--success);
+}
+
+.failBadge {
+  background: var(--error-glow);
+  color: var(--error);
+  border-color: var(--error);
+}
+
+.badgeIcon {
+  width: 32px;
+  height: 32px;
+}
+
+.passBadge h4, .failBadge h4 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.passBadge p, .failBadge p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* Practice layout */
+.practiceLayout {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.cardArea {
+  flex: 1;
+  max-width: 800px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .mockOverview {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .info ul {
+    align-items: center;
+  }
+  .startBtn {
+    align-self: center;
+    width: 100%;
+  }
+  .practiceLayout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .sidebarArea {
+    position: static;
+  }
+}

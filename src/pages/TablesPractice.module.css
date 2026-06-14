@@ -1,0 +1,208 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.header h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+.header p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.configLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.configCard {
+  padding: 1.5rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--glass-border);
+}
+
+.configCard h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  letter-spacing: 0.025em;
+}
+
+.input, .select {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all var(--transition-fast);
+}
+
+.input:focus, .select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-glow);
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+}
+
+.row .inputGroup {
+  flex: 1;
+}
+
+.startBtn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.85rem;
+  border-radius: var(--radius-lg);
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.25);
+  transition: transform var(--transition-fast);
+}
+
+.startBtn:hover {
+  transform: translateY(-1px);
+}
+
+.summaryCard {
+  padding: 1.5rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--glass-border);
+}
+
+.summaryCard h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+/* Practice layout */
+.practiceLayout {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.cardArea {
+  flex: 1;
+  max-width: 800px;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .practiceLayout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .sidebarArea {
+    position: static;
+  }
+}
+
+/* Practice Completed Layout */
+.completedLayout {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.completedCard {
+  width: 100%;
+  max-width: 800px;
+  padding: 2.5rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--glass-border);
+  text-align: center;
+  box-shadow: var(--shadow-xl);
+}
+
+.completedCard h2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--success);
+  margin-bottom: 0.5rem;
+  font-family: var(--font-heading);
+}
+
+.completedSub {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.completedActions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.restartBtn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+  color: white;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.8rem 1.75rem;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.25);
+  transition: transform var(--transition-fast);
+}
+
+.restartBtn:hover {
+  transform: translateY(-1px);
+}
+
+.changeSettingsBtn {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.8rem 1.75rem;
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+
+.changeSettingsBtn:hover {
+  background: var(--border-color);
+  color: var(--text-primary);
+}

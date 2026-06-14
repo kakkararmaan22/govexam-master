@@ -1,0 +1,110 @@
+.container {
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  letter-spacing: 0.025em;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+}
+
+.value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+}
+
+/* Status Cards */
+.successCard {
+  border-left: 4px solid var(--success);
+}
+.successCard .icon {
+  color: var(--success);
+}
+.successCard:hover {
+  border-color: var(--success);
+}
+
+.warningCard {
+  border-left: 4px solid var(--warning);
+}
+.warningCard .icon {
+  color: var(--warning);
+}
+.warningCard:hover {
+  border-color: var(--warning);
+}
+
+.errorCard {
+  border-left: 4px solid var(--error);
+}
+.errorCard .icon {
+  color: var(--error);
+}
+.errorCard:hover {
+  border-color: var(--error);
+}
+
+.infoCard {
+  border-left: 4px solid var(--primary);
+}
+.infoCard .icon {
+  color: var(--primary);
+}
+.infoCard:hover {
+  border-color: var(--primary);
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+  }
+  .card {
+    padding: 0.75rem;
+  }
+  .value {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

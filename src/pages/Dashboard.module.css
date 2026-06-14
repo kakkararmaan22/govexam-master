@@ -1,0 +1,319 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.25rem;
+  border-radius: var(--radius-2xl);
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(16, 185, 129, 0.05)), var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-lg);
+  gap: 2rem;
+}
+
+.bannerInfo h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  font-family: var(--font-heading);
+}
+
+.bannerInfo p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  max-width: 500px;
+  margin-bottom: 1rem;
+}
+
+.streakIndicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--warning-glow);
+  color: var(--warning);
+  padding: 0.4rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.fireIcon {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.quickStats {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.statBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--radius-lg);
+  min-width: 110px;
+  text-align: center;
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.statVal {
+  font-size: 1.35rem;
+  font-weight: 800;
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+}
+
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sectionHeader h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+.sectionHeader p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  position: relative;
+  transition: all var(--transition-normal);
+  border: 1px solid var(--glass-border);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--primary);
+}
+
+.cardLink {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem;
+  gap: 1rem;
+}
+
+.cardIconBox {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardIcon {
+  width: 24px;
+  height: 24px;
+  color: white;
+}
+
+/* Colors for icon boxes */
+.tablesColor { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+.squaresColor { background: linear-gradient(135deg, #10b981, #047857); }
+.cubesColor { background: linear-gradient(135deg, #f59e0b, #b45309); }
+.alphabetColor { background: linear-gradient(135deg, #8b5cf6, #5b21b6); }
+.equidistantColor { background: linear-gradient(135deg, #ec4899, #be185d); }
+.seriesColor { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+.codingColor { background: linear-gradient(135deg, #6366f1, #4338ca); }
+.relationsColor { background: linear-gradient(135deg, #f43f5e, #be123c); }
+.directionColor { background: linear-gradient(135deg, #14b8a6, #0f766e); }
+.rankingColor { background: linear-gradient(135deg, #84cc16, #4d7c0f); }
+.trackerColor { background: linear-gradient(135deg, #6b7280, #374151); }
+.challengeColor { background: linear-gradient(135deg, #ea580c, #c2410c); }
+
+.favBtn {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-tertiary);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.favBtn:hover {
+  transform: scale(1.1);
+  color: #f43f5e;
+}
+
+.isFav {
+  color: #f43f5e;
+  border-color: #f43f5e;
+  background: var(--error-glow);
+}
+
+.heartIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.cardContent h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+  font-family: var(--font-heading);
+}
+
+.cardContent p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.arrowIcon {
+  width: 14px;
+  height: 14px;
+  transition: transform var(--transition-fast);
+}
+
+.cardLink:hover .arrowIcon {
+  transform: translateX(4px);
+}
+
+/* Mock Test Callout Card */
+.mockTestCard {
+  grid-column: 1 / -1;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  transition: all var(--transition-normal);
+}
+
+.mockTestCard:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.mockLink {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.mockInfo {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.mockIcon {
+  width: 44px;
+  height: 44px;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.mockInfo h4 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+.mockInfo p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.mockStartBtn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+  color: white;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.8rem 1.75rem;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+  transition: transform var(--transition-fast);
+}
+
+.mockStartBtn:hover {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .bannerInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .quickStats {
+    justify-content: center;
+  }
+  .mockLink {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+  .mockInfo {
+    flex-direction: column;
+  }
+  .mockStartBtn {
+    width: 100%;
+  }
+}
